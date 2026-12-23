@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#fd8c69"/><stop offset="1" stop-color="#a34de5"/></linearGradient><linearGradient id="b" x2="1" y2="1"><stop stop-color="#c5f56b"/><stop offset="1" stop-color="#489d99"/></linearGradient></defs>
+<path fill="#f1eee7" d="M0 0h640v360H0z"/>
+<text x="24" y="47" fill="#222" font-family="Arial,sans-serif" font-size="32" font-weight="900" letter-spacing="-2">awwwards.</text>
+<path d="M24 65h592M24 309h592" stroke="#b5afa5"/>
+<g transform="translate(24 88)"><rect width="185" height="204" rx="3" fill="url(#a)"/><circle cx="92" cy="97" r="57" fill="none" stroke="#fce0aa" stroke-width="16"/><path d="M38 119q54-100 110 0" fill="none" stroke="#542d72" stroke-width="12"/></g>
+<g transform="translate(227 88)"><rect width="185" height="204" rx="3" fill="#282835"/><g fill="none" stroke="#c1a2ff" stroke-width="3"><ellipse cx="92" cy="100" rx="67" ry="33" transform="rotate(-45 92 100)"/><ellipse cx="92" cy="100" rx="67" ry="33" transform="rotate(-20 92 100)"/><ellipse cx="92" cy="100" rx="67" ry="33" transform="rotate(10 92 100)"/><ellipse cx="92" cy="100" rx="67" ry="33" transform="rotate(40 92 100)"/></g></g>
+<g transform="translate(430 88)"><rect width="185" height="204" rx="3" fill="url(#b)"/><path d="m20 157 74-125 73 125z" fill="#224c50"/><circle cx="94" cy="108" r="26" fill="#dcf39b"/></g>
+<text x="24" y="333" fill="#56534c" font-family="monospace" font-size="12" letter-spacing="2">DESIGN GALLERY / STUDY</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#66c8f0"/><stop offset="1" stop-color="#c3e8ee"/></linearGradient></defs>
+<path fill="url(#s)" d="M0 0h640v360H0z"/>
+<g fill="#f2fbf4" opacity=".9"><path d="M40 78q7-23 27-17 13-27 34-7 17-5 27 24z"/><path d="M396 62q9-22 25-13 17-22 34-5 18-2 24 18z"/></g>
+<g fill="#72a9a0"><path d="M0 206h35v-35h30v35h18v-58h32v58h29v-28h33v28h41v-49h37v49h33v-36h28v36h41v-62h29v62h21v-40h38v40h34v-64h25v64h29v-33h43v33h42v62H0z"/></g>
+<path d="M0 224q56-34 120-7t128-5 125 3 135-8 132 5v70H0z" fill="#71af68"/>
+<path d="M0 265h640v95H0z" fill="#e5c68e"/><path d="M0 276h640" stroke="#765f4b" stroke-width="4"/>
+<g stroke="#51576b" stroke-width="3" stroke-linejoin="round"><path d="M125 265V139h89v126" fill="#f5ae61"/><path d="M116 142l53-45 54 45z" fill="#e26c53"/><path d="M145 161h23v30h-23zm35 0h23v30h-23z" fill="#91d8ed"/><path d="M160 218h23v47h-23z" fill="#9e785d"/><path d="M456 263V168h66v95" fill="#f2db75"/><path d="M449 170l40-36 40 36z" fill="#da745d"/></g>
+<g transform="translate(321 184)" stroke="#4c4351" stroke-width="4" stroke-linecap="round"><circle cy="-26" r="23" fill="#f2b888"/><path d="M-22-31q8-34 35-17l9 15-22-8z" fill="#66433c"/><path d="M-17 1q17-8 34 0l10 48-49 0z" fill="#ec7053"/><path d="m-17 8-21 32m55-31 20 24m-47 16-9 37m31-37 12 37" fill="none"/><path d="M-9-23h1m16 0h1"/></g>
+<text x="22" y="29" fill="#285367" font-family="monospace" font-weight="bold" font-size="13" letter-spacing="2">ILLUSTRATED RESUME</text>
+</svg>

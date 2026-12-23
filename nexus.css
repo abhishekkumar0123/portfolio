@@ -1,0 +1,137 @@
+/* The hub extends the existing portfolio and Arcade palette. */
+.nexus-menu-toggle{display:none}
+.landscape-shell.hero-lit::after{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(ellipse 260px 190px at var(--light-x,50%) var(--light-y,25%),
+    rgba(255,174,116,.15),transparent 75%);
+}
+.landscape-shell .topbar,.landscape-shell main{position:relative;z-index:1}
+.landscape-shell .topbar{z-index:3}
+.nexus-section{
+  --nx-bg:#f0e9dd;--nx-panel:#f8f1e5;--nx-text:#27231c;--nx-muted:#625748;
+  --nx-line:#cfc1ac;--nx-coral:#f15b2a;--nx-cyan:#795638;--nx-violet:#a3694b;
+  color:var(--nx-text);background-color:var(--nx-bg);position:relative;overflow:clip;
+  padding:clamp(48px,7vw,110px) 0;
+  background-image:radial-gradient(ellipse at 90% 0%,#f9dcb9 0%,transparent 33%),
+    linear-gradient(#7963470b 1px,transparent 1px),linear-gradient(90deg,#7963470b 1px,transparent 1px);
+  background-size:auto,42px 42px,42px 42px;
+}
+.nexus-heading{max-width:780px}
+.nexus-kicker,.card-eyebrow,.track-index,.track-level,.node-number,.reward-state{
+  font:700 11px/1.4 'Courier New',monospace;letter-spacing:.11em;text-transform:uppercase
+}
+.nexus-kicker{display:flex;align-items:center;gap:9px;color:var(--nx-cyan)}
+.nexus-kicker span{width:8px;height:8px;background:var(--nx-coral);box-shadow:0 0 10px #f15b2a44}
+.nexus-heading h2,.nexus-section-head h3{
+  font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;
+  letter-spacing:-.025em;line-height:1.04;margin:9px 0
+}
+.nexus-heading h2{font-size:clamp(48px,8vw,118px)}
+.nexus-heading h2 span,.nexus-section-head h3 span{color:var(--nx-coral)}
+.nexus-heading p,.nexus-section-head p,.nexus-profile p,.nexus-card-body p,.reward-card p,.skill-detail{
+  color:var(--nx-muted);line-height:1.55;margin:0
+}
+.nexus-heading p{font-size:clamp(16px,1.5vw,21px)}
+.nexus-subnav{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 34px}
+.nexus-subnav a,.nexus-action,.nexus-tags span{
+  border:1px solid var(--nx-line);border-radius:100px;padding:8px 13px;
+  font-size:13px;font-weight:700
+}
+.nexus-subnav a,.nexus-action{transition:color .2s,border-color .2s,background .2s,transform .2s}
+.nexus-subnav a:hover,.nexus-action:hover{color:#3a291b;border-color:var(--nx-cyan);background:#f4d6b5;transform:translateY(-2px)}
+.nexus-panel,.skill-track,.nexus-card,.reward-card{
+  background:linear-gradient(145deg,#fbf4e8,#e9decc);
+  box-shadow:inset 0 0 0 3px #fff8,0 4px 14px #5e45231a;
+  border:1px solid var(--nx-line);border-radius:16px
+}
+.nexus-profile{padding:clamp(20px,3.5vw,48px);display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.profile-identity{display:flex;align-items:center;gap:18px}
+.profile-emblem{
+  width:clamp(62px,8vw,105px);aspect-ratio:1;flex:none;display:grid;place-items:center;position:relative;
+  border:1px solid #b8946c;border-radius:22%;background:linear-gradient(140deg,#f4d6ad,#d4ad86);
+  box-shadow:inset 0 0 0 3px #fff5,0 3px 10px #79563833;
+  font:400 clamp(28px,4vw,54px)/1 Anton,Impact,sans-serif
+}
+.profile-emblem span{position:absolute;right:8%;top:8%;font:14px Arial;color:var(--nx-cyan)}
+.profile-identity h3{font:400 clamp(28px,3.6vw,55px)/1.05 Anton,Impact,sans-serif;text-transform:uppercase;margin:6px 0}
+.profile-stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--nx-line);padding-top:20px;gap:12px}
+.profile-stats div{display:grid;gap:3px}
+.profile-stats strong{font:400 clamp(26px,3vw,44px)/1 Anton,Impact,sans-serif;color:var(--nx-cyan)}
+.profile-stats span{font-size:13px;color:var(--nx-muted)}
+.nexus-block{margin-top:clamp(48px,6vw,95px);scroll-margin-top:20px}
+.nexus-section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:20px}
+.nexus-section-head h3{font-size:clamp(36px,5vw,74px);margin-bottom:0}
+.nexus-section-head p{font-size:14px}
+.skill-grid,.nexus-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.skill-track{--track:var(--nx-violet);padding:20px}
+.skill-track.cyan{--track:#827044}.skill-track.coral{--track:var(--nx-coral)}
+.track-top{display:flex;align-items:center;gap:12px}
+.track-index,.track-level{color:var(--track)}
+.track-top h4,.nexus-card h4,.reward-card h4{margin:0;font-size:clamp(19px,2vw,27px);letter-spacing:-.04em}
+.track-level{display:block;margin:12px 0 5px}
+.skill-track progress{appearance:none;display:block;width:100%;height:5px;border:0;border-radius:10px;overflow:hidden;background:#d9cbb5}
+.skill-track progress::-webkit-progress-bar{background:#d9cbb5}
+.skill-track progress::-webkit-progress-value{background:var(--track)}
+.skill-track progress::-moz-progress-bar{background:var(--track)}
+.skill-nodes{display:grid;gap:8px;margin:18px 0 12px;border-left:1px solid var(--nx-line);padding-left:12px}
+.skill-node{
+  position:relative;display:flex;gap:10px;align-items:center;text-align:left;
+  background:#f7efe1;color:var(--nx-text);border:1px solid var(--nx-line);border-radius:8px;padding:10px
+}
+.skill-node:before{content:"";position:absolute;left:-17px;width:7px;height:7px;border-radius:50%;background:var(--nx-line)}
+.skill-node.explored:before,.skill-node[aria-expanded="true"]:before{background:var(--track);box-shadow:0 0 9px var(--track)}
+.skill-node.explored{animation:node-unlock .45s ease-out}
+@keyframes node-unlock{from{box-shadow:0 0 15px var(--track)}to{box-shadow:0 0 0 transparent}}
+.skill-node:hover,.skill-node[aria-expanded="true"]{border-color:var(--track)}
+.node-number{color:var(--track)}
+.skill-detail{font-size:13px;min-height:40px}
+.nexus-card{overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s}
+.nexus-card:hover{transform:translateY(-4px);border-color:var(--nx-violet);box-shadow:0 9px 25px #70502b26}
+.card-preview{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#e2d3bd}
+.nexus-card-body{display:flex;flex-direction:column;align-items:start;gap:9px;padding:18px;flex:1}
+.card-eyebrow{color:var(--nx-cyan)}
+.nexus-card-body p,.reward-card p{font-size:14px}
+.nexus-tags,.card-actions{display:flex;flex-wrap:wrap;gap:6px}
+.nexus-tags span{font-size:11px;padding:5px 8px;color:var(--nx-muted)}
+.card-actions,.inspiration-card .nexus-action{margin-top:auto;padding-top:5px}
+.nexus-action{display:inline-flex;align-items:center;justify-content:center;background:#f4e3cb;color:var(--nx-text);cursor:pointer}
+.inspiration-card .nexus-action{padding-top:8px}
+.link-pending{font:12px/1.5 'Courier New',monospace;color:var(--nx-muted);padding:6px 3px}
+.reward-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.reward-card{padding:18px;position:relative;display:grid;justify-items:start;gap:7px}
+.reward-icon{width:42px;height:42px;display:grid;place-items:center;background:#e6d5bc;color:var(--nx-muted);border:1px solid var(--nx-line);border-radius:12px;font-size:24px}
+.reward-state{color:var(--nx-muted)}
+.reward-card.earned{border-color:#b58352}
+.reward-card.earned .reward-icon{color:var(--nx-cyan);box-shadow:0 0 15px #bd89584d;animation:reward-in .35s ease-out}
+.reward-card.earned .reward-state{color:var(--nx-cyan)}
+@keyframes reward-in{from{transform:scale(.8)}to{transform:scale(1)}}
+.nexus-contact{background:#e6d9c5;color:#27231c;border-top:1px solid #c9b79d}
+.nexus-contact .eyebrow,.nexus-contact p{color:#625748}
+.nexus-contact .action-button{background:#29231b;color:#fff4e5}
+.nexus-contact .action-button:hover{background:#b64b26}
+[hidden]{display:none!important}
+@media(max-width:900px){
+  .nexus-menu-toggle{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(255,255,255,.62);border-radius:100px;background:rgba(255,255,255,.35);padding:7px 12px;font-weight:700}
+  .landscape-shell .inline-nav{display:none;position:absolute;top:100%;left:0;right:0;flex-wrap:wrap;gap:8px 18px;padding:16px;
+    margin-top:8px;background:rgba(244,235,219,.92);border:1px solid rgba(255,255,255,.68);border-radius:16px;box-shadow:0 12px 30px #33271924,inset 0 1px 0 #ffffff80}
+  .landscape-shell .inline-nav.menu-open{display:flex}
+  .nav-item{font-size:15px}
+  .nav-brand-name{display:inline}
+}
+@media(max-width:720px){
+  .nexus-profile{grid-template-columns:1fr;gap:16px}
+  .skill-grid,.nexus-cards{grid-template-columns:1fr}
+  .reward-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nexus-section-head,.nexus-contact .contact-layout{align-items:start;flex-direction:column}
+  .profile-stats span{font-size:11px}
+  .nexus-card .card-preview{max-height:260px}
+}
+@media(min-width:721px) and (max-width:1000px){
+  .reward-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(prefers-reduced-motion:reduce){
+  .nexus-card,.nexus-action,.nexus-subnav a{transition:none}
+  .reward-card.earned .reward-icon,.skill-node.explored{animation:none}
+  .landscape-shell.hero-lit::after{display:none}
+}
+

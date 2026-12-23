@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#a9e1f6"/><stop offset="1" stop-color="#f6dfab"/></linearGradient><linearGradient id="earth" x2="0" y2="1"><stop stop-color="#966243"/><stop offset="1" stop-color="#563d3b"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h640v360H0z"/><circle cx="530" cy="56" r="28" fill="#ffefb1"/>
+<g fill="#fff" opacity=".7"><path d="M45 68q10-23 29-12 15-26 36-5 18-3 25 17z"/><path d="M357 39q8-17 23-10 10-15 24-4 16-3 24 14z"/></g>
+<path d="M55 203 325 107 580 201 315 321z" fill="#6c9d58"/><path d="m55 203 260 118 265-120-18 39-246 114L73 241z" fill="url(#earth)"/>
+<path d="m55 203 270-96 255 94-266 116z" fill="#8cbd70"/>
+<path d="M136 218 333 146 494 207 307 284z" fill="#cfb68c"/><path d="m154 220 180-65 145 53-173 68z" fill="#686b70"/><path d="m198 224 148-53 99 36-145 55z" fill="none" stroke="#e9dcb3" stroke-width="3" stroke-dasharray="12 10"/>
+<g stroke="#536b43" stroke-width="2"><g fill="#4b9258"><path d="m113 173 20-42 18 42-20 12z"/><path d="m475 169 19-46 22 42-23 12z"/><path d="m430 135 15-33 17 31-16 10z"/></g><g fill="#6c4a38"><path d="M129 170h6v23h-6z"/><path d="M490 162h6v23h-6z"/></g></g>
+<g transform="translate(260 186)"><path d="m0 31 61-23 41 17-58 26z" fill="#d84738"/><path d="m0 31 44 20v15L0 45z" fill="#a8322f"/><path d="m44 51 58-26v15L44 66z" fill="#c03930"/><path d="m19 23 36-14 26 10-37 16z" fill="#b8d9de"/><circle cx="17" cy="48" r="8" fill="#313440"/><circle cx="76" cy="46" r="8" fill="#313440"/></g>
+<text x="22" y="29" fill="#3c4b48" font-family="monospace" font-weight="bold" font-size="13" letter-spacing="2">3D WORLD STUDY</text>
+</svg>

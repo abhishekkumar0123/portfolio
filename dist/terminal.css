@@ -1,0 +1,47 @@
+.terminal-section{
+  --term-bg:#0a100c;--term-panel:#101912;--term-text:#e4eee2;--term-muted:#b2c1ae;
+  --term-green:#7fe38e;--term-amber:#f0c16e;--term-line:#34543b;
+  padding:clamp(48px,7vw,100px) 0;color:var(--term-text);font-family:'Courier New',monospace;
+  background:var(--term-bg);border-top:1px solid var(--term-line)
+}
+.terminal-layout{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:clamp(24px,5vw,76px)}
+.terminal-kicker{margin:0 0 12px;color:var(--term-amber);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.terminal-intro h2{margin:0;font-size:clamp(30px,5vw,68px);line-height:1.04;letter-spacing:-.06em;text-transform:uppercase}
+.terminal-intro h2 span{color:var(--term-green)}
+.terminal-intro>p:last-child{max-width:390px;margin:14px 0 0;color:var(--term-muted);font-size:15px;line-height:1.6}
+.terminal-window{min-width:0;overflow:hidden;border:1px solid var(--term-line);background:var(--term-panel);box-shadow:0 12px 34px #0004}
+.terminal-titlebar{display:flex;justify-content:space-between;gap:12px;padding:11px 14px;border-bottom:1px solid var(--term-line);color:var(--term-green);font-size:11px;font-weight:700;letter-spacing:.04em}
+.terminal-api-label{color:var(--term-amber)}
+.terminal-log{display:flex;flex-direction:column;gap:16px;min-height:180px;max-height:300px;overflow:auto;padding:18px 16px;scrollbar-color:var(--term-line) var(--term-panel)}
+.terminal-message{border-left:2px solid var(--term-green);padding-left:12px;overflow-wrap:anywhere}
+.terminal-message.user{border-left-color:var(--term-amber)}
+.terminal-message.error{border-left-color:var(--term-amber);color:var(--term-amber)}
+.terminal-sender{display:block;margin-bottom:5px;color:var(--term-green);font-size:11px;font-weight:700}
+.terminal-message.user .terminal-sender,.terminal-message.error .terminal-sender{color:var(--term-amber)}
+.terminal-message p{margin:0;color:var(--term-text);font-size:13px;line-height:1.6;white-space:pre-wrap}
+.terminal-message.error p{color:var(--term-amber)}
+.terminal-form{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid var(--term-line)}
+.terminal-form label{color:var(--term-green);font-size:clamp(10px,1vw,12px);font-weight:700;white-space:nowrap}
+.terminal-form input{width:100%;min-width:0;border:0;border-bottom:1px solid #536c56;border-radius:0;padding:9px 2px;background:transparent;color:var(--term-text);font:13px 'Courier New',monospace}
+.terminal-form input::placeholder{color:#a7b3a5;opacity:1}
+.terminal-form input:focus-visible{outline:2px solid var(--term-green);outline-offset:3px}
+.terminal-form button{border:1px solid var(--term-green);border-radius:2px;padding:8px 11px;background:var(--term-green);color:#09100a;font:700 12px 'Courier New',monospace;white-space:nowrap;transition:background .2s,color .2s}
+.terminal-form button:hover:not(:disabled){background:#a2efaa}
+.terminal-form button:disabled{cursor:wait;opacity:.65}
+.terminal-status{min-height:16px;margin:0;padding:0 14px 12px;color:var(--term-muted);font-size:11px;line-height:1.45}
+.terminal-status.error{color:var(--term-amber)}
+.terminal-section :focus-visible{outline-color:var(--term-green)}
+@media(max-width:800px){
+  .terminal-layout{grid-template-columns:1fr;gap:22px}
+  .terminal-intro>p:last-child{margin-top:9px}
+}
+@media(max-width:420px){
+  .terminal-form{grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .terminal-form label{grid-column:1/-1}
+  .terminal-form button{grid-column:2;grid-row:2}
+  .terminal-form input{grid-column:1;grid-row:2}
+  .terminal-log{padding:14px 12px}
+}
+@media(prefers-reduced-motion:reduce){
+  .terminal-form button{transition:none}
+}
